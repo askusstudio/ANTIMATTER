@@ -1,0 +1,24 @@
+# ANTIMATTER Tasks
+
+- `[x]` 1. **Phase 1: Foundation**
+  - `[x]` Initialize Next.js project
+  - `[x]` Set up global CSS variables (colors, spacing, shadows for glassmorphism)
+  - `[x]` Create base Application Shell (Sidebar & Topbar component)
+  - `[x]` Implement Theme toggle (Dark/Light mode) logic
+- `[x]` 2. **Phase 2: Dashboard Implementation**
+  - `[x]` Create responsive Dashboard Grid layout
+  - `[x]` Build KPI Card components (glassmorphism style)
+  - `[x]` Add placeholder charts/activity feeds
+- `[x]` 3. **Phase 3: Module Mockups**
+  - `[x]` Create HRMS & Team views
+  - `[x]` Create CRM & Sales views
+  - `[x]` Create Projects & Tasks views
+- `[x]` 4. **Phase 4: Refinement**
+  - `[x]` Polish animations and hover states
+  - `[x]` Ensure mobile responsiveness
+  - `[x]` Final verification and Walkthrough creation
+- `[x]` 5. **Phase 5: AI Infrastructure Setup**
+  - `[x]` Install Vercel AI SDK
+  - `[x]` Create core AI utility structure (`src/lib/ai`)
+  - `[x]` Scaffold AI API Routes for streaming responses
+  - `[x]` Integrate an AI entry point in the UI (e.g. AI Assistant FAB)
